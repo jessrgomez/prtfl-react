@@ -108,6 +108,21 @@ export default function ProjectsSection() {
                 <span key={tech}>{tech}</span>
               ))}
             </div>
+            {project.links && (
+              <div className="project-links">
+                {project.links.map((link) => (
+                  <a
+                    key={link.href}
+                    href={link.href}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    onClick={(e) => e.stopPropagation()}
+                  >
+                    {link.label} ↗
+                  </a>
+                ))}
+              </div>
+            )}
             <button
               className="project-details-toggle"
               type="button"

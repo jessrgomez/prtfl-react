@@ -12,7 +12,7 @@
   {
     "id": "projects",
     "label": "Projects",
-    "content": "Projects: iGaming Platform (AP v1, v2, Community, Retail App) for DigiPlus; Sapphire Portal and In-Flight Entertainment System, Atlas ERP System, Aerovault Tracking System for Global JD Holdings."
+    "content": "Projects: iGaming Platform (AP v1, v2, Community, Retail App) for DigiPlus; Sapphire Portal and In-Flight Entertainment System, Atlas ERP System, Aerovault Tracking System for Global JD Holdings. Personal project: DevFlow (github.com/jessrgomez/devflow), a full-stack project management app for dev and QA teams with tasks and Kanban, bug tracking, a QA Center, releases, team chat and meetings with Minutes of Meeting; built with Vue 3, Spring Boot, MySQL, WebSocket live updates and an offline-first Android app (Capacitor)."
   },
   {
     "id": "education",

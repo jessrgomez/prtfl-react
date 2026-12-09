@@ -70,6 +70,15 @@ export default function ProjectModal({ project, onClose }: Props) {
               <span key={tech}>{tech}</span>
             ))}
           </div>
+          {project.links && (
+            <div className="project-links">
+              {project.links.map((link) => (
+                <a key={link.href} href={link.href} target="_blank" rel="noopener noreferrer">
+                  {link.label} ↗
+                </a>
+              ))}
+            </div>
+          )}
           <p className="project-details-label">Key contribution</p>
           <div className="project-details">
             <ul>

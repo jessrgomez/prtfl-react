@@ -7,6 +7,16 @@ import aerovaultImg from '../assets/projects/aerovault.png'
 import sapphireWebsiteImg from '../assets/projects/sapphire-website.jpg'
 import aerostrategiesImg from '../assets/projects/aerostrategies-timesheet.jpg'
 import sapphireCityImg from '../assets/projects/sapphire-city.jpg'
+import devflowDashboardImg from '../assets/projects/devflow-dashboard.png'
+import devflowBoardImg from '../assets/projects/devflow-board.png'
+import devflowQaImg from '../assets/projects/devflow-qa-center.png'
+import devflowChatImg from '../assets/projects/devflow-team-chat.png'
+import devflowMinutesImg from '../assets/projects/devflow-meeting-minutes.png'
+
+export interface ProjectLink {
+  label: string
+  href: string
+}
 
 export interface Project {
   title: string
@@ -16,9 +26,28 @@ export interface Project {
   tech: string[]
   highlights: string[]
   images?: string[]
+  links?: ProjectLink[]
 }
 
 export const projects: Project[] = [
+  {
+    title: 'DevFlow: Project Management for Dev & QA Teams',
+    company: 'Personal project',
+    industries: ['Developer Tools'],
+    description:
+      'Designed and built a full-stack workspace where software teams plan tasks, track bugs, run QA, ship releases, chat and hold meetings in one place, with live updates and an offline-first Android app.',
+    tech: ['VueJS', 'Pinia', 'Vite', 'Java', 'Spring Boot', 'MySQL', 'WebSocket', 'Capacitor', 'Docker', 'GitHub Actions'],
+    highlights: [
+      'Kanban boards, a bug workflow from triage to verification, and a QA Center where a failed test hands off to a bug automatically',
+      'Role-based access control with module-level permissions, enforced on every API endpoint and covered by an endpoint security test',
+      'Real-time updates over WebSocket, so every change appears live for the whole team',
+      'Offline-first Android app (Capacitor) with an encrypted local database and safe sync using idempotency keys and optimistic concurrency',
+      'Meetings with agendas, attachments and Minutes of Meeting with revisions, action items and PDF / Word export',
+      'CI on GitHub Actions with 500+ frontend and 450+ backend tests, and Docker for deployment'
+    ],
+    images: [devflowDashboardImg, devflowBoardImg, devflowQaImg, devflowChatImg, devflowMinutesImg],
+    links: [{ label: 'View on GitHub', href: 'https://github.com/jessrgomez/devflow' }]
+  },
   {
     title: 'AP Core (iGaming Platform: ap-v1 & ap-v2)',
     company: 'DigiPlus Interactive Corp.',
