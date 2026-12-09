@@ -694,13 +694,18 @@ textarea {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  width: 3.25rem;
+  /* A circle the size of the round GitHub logo, so the hover background matches its shape */
+  align-self: center;
+  width: 2.75rem;
+  height: 2.75rem;
   padding: 0;
+  border-color: transparent;
+  border-radius: 50%;
 }
 
 .btn-icon svg {
-  width: 1.4em;
-  height: 1.4em;
+  width: 1.8em;
+  height: 1.8em;
 }
 
 /* About */
