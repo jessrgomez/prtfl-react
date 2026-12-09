@@ -27,7 +27,7 @@ const knowledgeKeywords: Record<string, string[]> = {
   projects: ['project', 'portfolio', 'built', 'igaming', 'sapphire', 'atlas', 'aerovault', 'devflow'],
   education: ['education', 'school', 'degree', 'university', 'college', 'study'],
   contact: ['contact', 'email', 'hire', 'available', 'reach', 'get in touch'],
-  location: ['location', 'based', 'where', 'philippines', 'remote']
+  location: ['location', 'based', 'where', 'philippines', 'remote', 'sponsor', 'visa', 'relocat', 'abroad', 'overseas']
 }
 
 function matchLiveKnowledge(text: string, entries: KnowledgeEntry[]): string | undefined {
@@ -66,8 +66,9 @@ const knowledgeBase = [
       "Jessica is open to new opportunities! You can reach her through the Contact form at the bottom of this page, or email her directly. Scroll down to the Contact section to send a message or copy her email."
   },
   {
-    keywords: ['location', 'based', 'where', 'philippines', 'remote'],
-    response: 'Jessica is based in Pampanga, Philippines (UTC+8) and is open to remote and on-site opportunities.'
+    keywords: ['location', 'based', 'where', 'philippines', 'remote', 'sponsor', 'visa', 'relocat', 'abroad', 'overseas'],
+    response:
+      'Jessica is based in Pampanga, Philippines (UTC+8). She is open to remote and on-site roles, and to relocating abroad with visa sponsorship.'
   },
   {
     keywords: ['cv', 'resume', 'download'],

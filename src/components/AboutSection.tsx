@@ -32,7 +32,9 @@ export default function AboutSection({ developerData }: Props) {
           ))}
           <p className="about-availability">
             <span className={`status-dot ${!developerData.available ? 'status-dot--off' : ''}`}></span>
-            {developerData.available ? 'Open to new opportunities' : 'Currently not taking new projects'}
+            {developerData.available
+              ? 'Open to new opportunities, including relocation abroad with visa sponsorship'
+              : 'Currently not taking new projects'}
           </p>
         </div>
         <div className="about-visual">{isVisible && <DeveloperScene stack={developerData.stack} />}</div>

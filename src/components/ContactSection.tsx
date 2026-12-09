@@ -62,8 +62,8 @@ export default function ContactSection() {
         <p className="section-kicker">Let's build something reliable and useful.</p>
         <h3>Looking for a frontend developer who understands both product and delivery?</h3>
         <p>
-          I'm open to frontend development, project coordination, and collaborative opportunities. Tell me about your
-          team or the problem you're solving.
+          I'm open to frontend development, project coordination, and collaborative opportunities, including roles
+          abroad. I'm ready to relocate with visa sponsorship. Tell me about your team or the problem you're solving.
         </p>
         <form className="contact-form" onSubmit={submitForm}>
           <div className="contact-form-row">
@@ -129,6 +129,7 @@ export default function ContactSection() {
           <span>
             <span className="status-dot"></span> Open to opportunities
           </span>
+          <span className="contact-meta-highlight">Open to relocation · Visa sponsorship</span>
           <span>Pampanga, Philippines · UTC+8</span>
         </div>
         <div className="contact-links">
